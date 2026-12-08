@@ -1,0 +1,7 @@
+Identificador URL;Nome;SKU;Peso (kg);Altura (cm);Largura (cm);Comprimento (cm)
+interruptor;Interruptor inteligente;EX01;0,2;8;12;5
+sensor;Sensor de movimento;EX02;0;5;5;4
+tomada;Tomada inteligente;EX03;0,3;150;10;8
+hub;Hub Zigbee;EX04;0,15;4;8;8
+hub;;EX05;0,16;4;8;8
+modulo;Modulo rele;EX06;abc;3;;5
